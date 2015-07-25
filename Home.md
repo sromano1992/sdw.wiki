@@ -1,1 +1,1 @@
-[Official web page](sromano.atlervista.org/sdw)Welcome to the sdw wiki!
+www.sromano.altervista.org/sdw
